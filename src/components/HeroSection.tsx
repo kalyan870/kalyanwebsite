@@ -234,7 +234,7 @@ export default function HeroSection() {
               className="absolute left-2 sm:-left-6 bottom-14 z-20 bg-[#dff247] border border-black px-4 sm:px-5 py-3 sm:py-3.5 shadow-[5px_5px_0_#000]"
             >
               <strong className="block font-mono-code text-3xl md:text-4xl font-bold leading-none tabular-nums text-black">
-                51+
+                58+
               </strong>
               <span className="font-mono-code text-[10px] tracking-[0.08em] text-black uppercase">
                 Public GitHub Repos

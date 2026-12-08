@@ -85,7 +85,7 @@ export default function AboutSection() {
             <div className="grid grid-cols-3 gap-6 border-t border-black/20 pt-7 pb-8">
               <div>
                 <strong className="block font-mono-code text-3xl md:text-4xl font-bold tabular-nums text-black leading-none mb-2">
-                  51+
+                  58+
                 </strong>
                 <span className="text-xs text-black/75 block">Public GitHub repositories</span>
               </div>

@@ -193,7 +193,7 @@ export const FOCUS_DIMENSIONS: FocusDimension[] = [
     description:
       "Pairing FastAPI, Django REST, PostgreSQL, and Supabase backends with responsive React, Next.js, and TypeScript interfaces packaged cleanly in Docker.",
     highlights: ["React & TypeScript", "FastAPI & Django", "PostgreSQL & Docker"],
-    ctaLabel: "Browse All 51+ Repos",
+    ctaLabel: "Browse All 58+ Repos",
     ctaUrl: "https://github.com/kalyan870?tab=repositories",
     accentLabel: "PyPI & Vercel",
   },

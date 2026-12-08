@@ -180,7 +180,7 @@ export default function ProjectsSection({
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-black border-b border-black pb-0.5 hover:text-[#4d3fab] hover:border-[#4d3fab] whitespace-nowrap shrink-0 self-start sm:self-auto"
             >
-              <span>All 51+ repositories</span>
+              <span>All 58+ repositories</span>
               <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
             </a>
           </div>
