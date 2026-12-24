@@ -9,6 +9,12 @@ Personal portfolio for AI engineering, GenAI, agent workflows, and full-stack pr
 
 **[Open the live portfolio →](https://kalyanwebsite-870.vercel.app/)**
 
+## Live preview
+
+![Live screenshot of kalyanwebsite — Saragadam Kalyan's AI Engineering Portfolio](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://kalyan870.github.io/kalyanwebsite/)
+
 ## Live deployments
 
 | Host | URL | Status checked 2026-11-27 |
