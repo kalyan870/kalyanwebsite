@@ -193,7 +193,7 @@ export const FOCUS_DIMENSIONS: FocusDimension[] = [
     description:
       "Pairing FastAPI, Django REST, PostgreSQL, and Supabase backends with responsive React, Next.js, and TypeScript interfaces packaged cleanly in Docker.",
     highlights: ["React & TypeScript", "FastAPI & Django", "PostgreSQL & Docker"],
-    ctaLabel: "Browse All 58+ Repos",
+    ctaLabel: "Browse all repositories",
     ctaUrl: "https://github.com/kalyan870?tab=repositories",
     accentLabel: "PyPI & Vercel",
   },
@@ -201,17 +201,16 @@ export const FOCUS_DIMENSIONS: FocusDimension[] = [
 
 export const CURATED_PROJECTS: ProjectItem[] = [
   {
-    id: "agentflow-ai",
-    repoSlug: "AgentFlow-AI",
-    title: "AgentFlow AI",
+    id: "ai-projects-collection",
+    repoSlug: "ai-projects",
+    title: "AI Projects Collection",
     category: "AI Agents",
-    stack: ["Python", "FastAPI", "LangGraph", "React 19", "Docker"],
+    stack: ["Python", "Next.js", "AI systems"],
     description:
-      "Autonomous multi-agent workflow orchestration engine built with LangGraph featuring dynamic task routing, dependency DAG execution, state persistence, and real-time SSE token streaming to a React 19 graph canvas.",
+      "A portfolio collection of Browser Agent, Codebase Analyst, Multimodal Video QA, Alignment Lab, and Local Voice Assistant projects, with architecture diagrams and recorded demonstrations.",
     architectureNote:
-      "Integrates multi-provider fallback across OpenAI, Anthropic Claude, and Groq with exponential backoff, human-in-the-loop checkpoints, Pydantic v2 validation, and containerized Docker deployment.",
-    repoUrl: "https://github.com/kalyan870/AgentFlow-AI",
-    lastUpdated: "Oct 2026",
+      "This repository groups independent project folders and previews; it is not one integrated application, and each project's source and deployment scope should be checked separately.",
+    repoUrl: "https://github.com/kalyan870/ai-projects",
     featured: true,
   },
   {
@@ -791,17 +790,16 @@ export const RESUME_DATA = {
   ] as ResumeExperienceItem[],
   projects: [
     {
-      title: "AgentFlow AI",
-      subtitle: "Autonomous Multi-Agent Workflow Engine",
-      period: "Aug 2026 – Oct 2026",
-      stack: "Python, FastAPI, LangGraph, LangChain, React 19, TypeScript, Tailwind CSS, Docker",
-      repoLabel: "GitHub: AgentFlow-AI",
-      repoUrl: "https://github.com/kalyan870/AgentFlow-AI",
+      title: "AI Projects Collection",
+      subtitle: "Portfolio of AI application projects and demonstrations",
+      period: "2026",
+      stack: "Python, Next.js, AI agents, computer vision, local AI",
+      repoLabel: "GitHub: ai-projects",
+      repoUrl: "https://github.com/kalyan870/ai-projects",
       bullets: [
-        "Built autonomous multi-agent orchestration engine in LangGraph with dynamic task routing, dependency DAG execution, and state persistence.",
-        "Integrated multi-provider fallback across OpenAI, Anthropic Claude, and Groq with exponential backoff and human-in-the-loop checkpoints.",
-        "Engineered real-time SSE token streaming to a React 19 + TypeScript graph canvas with live agent execution tracing and replay.",
-        "Structured with layered clean architecture (Pydantic v2 validation, structured logging, safe exception handling) and containerized with Docker.",
+        "Organized five independent project areas: Browser Agent, Codebase Analyst, Multimodal Video QA, Alignment Lab, and Local Voice Assistant.",
+        "Included architecture diagrams and recorded demonstrations to make each project easier to review.",
+        "Documented the collection as separate projects rather than one integrated application.",
       ],
     },
     {
