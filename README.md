@@ -1,5 +1,13 @@
 # kalyanwebsite — Saragadam Kalyan's AI Engineering Portfolio
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://kalyan870.github.io/kalyanwebsite/)
+
+🌐 **Live App:** [https://kalyan870.github.io/kalyanwebsite/](https://kalyan870.github.io/kalyanwebsite/)
+
+<!-- live-demo:end -->
+
+
 Personal portfolio for AI engineering, GenAI, agent workflows, and full-stack projects. Built with React 19, TypeScript, Vite 8, Tailwind CSS, Firebase, and Gemini server routes.
 
 [![Live portfolio](https://img.shields.io/badge/Live-Portfolio-111827?logo=vercel&logoColor=white)](https://kalyanwebsite-870.vercel.app/)
